@@ -73,8 +73,7 @@ Quan-ly-kho-sieu-thi-DSA/
 │   ├── samples/               # Dữ liệu mẫu (>= 30 bản ghi)
 │   └── benchmarks/            # Dữ liệu lớn (10^4 - 10^5 bản ghi) & kết quả đo
 ├── tests/                     # Kiểm thử chức năng, biên, dữ liệu lỗi
-├── docs/                      # Kế hoạch, báo cáo (15–30 trang), slide (10–15 trang)
-│   ├── PLAN.md                # Kế hoạch thực hiện & phân công nhóm
+├── docs/                      # Báo cáo (15–30 trang), slide (10–15 trang)
 │   ├── report/
 │   └── slides/
 └── build/                     # Thư mục xuất file biên dịch (không commit)
@@ -90,10 +89,6 @@ Quan-ly-kho-sieu-thi-DSA/
 - Mọi thành viên đều nắm rõ và giải thích được mã nguồn của nhóm khi bảo vệ.
 
 ---
-
-## Kế hoạch & phân công
-
-Xem chi tiết tại [docs/PLAN.md](docs/PLAN.md).
 
 ## Liên kết Repository
 

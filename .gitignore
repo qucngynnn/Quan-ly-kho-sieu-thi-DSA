@@ -27,3 +27,6 @@ desktop.ini
 
 # Temporary generated benchmark outputs (keep sample data)
 data/benchmarks/*.tmp
+
+# Internal planning notes (keep local only)
+docs/PLAN.md
