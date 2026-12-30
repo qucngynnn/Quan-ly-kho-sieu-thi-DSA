@@ -1,0 +1,29 @@
+# Build outputs
+build/
+bin/
+obj/
+*.exe
+*.out
+*.o
+*.obj
+*.a
+*.lib
+*.pdb
+*.ilk
+
+# IDE / Editor
+.vscode/
+.vs/
+.idea/
+*.user
+*.suo
+*.sln.docstates
+CMakeUserPresets.json
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary generated benchmark outputs (keep sample data)
+data/benchmarks/*.tmp
